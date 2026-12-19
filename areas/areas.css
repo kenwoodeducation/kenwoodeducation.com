@@ -175,3 +175,25 @@ ol.steps .step p { font-size: 0.92rem; color: var(--muted); line-height: 1.75; }
 .btn-wa:hover { background: #f1fbf4; }
 .ap-contact { margin-top: 0.9rem; font-size: 0.82rem; color: var(--hint); }
 .ap-contact a { color: var(--forest-dark); }
+
+/* Area page additions (Dec 2026): trust line, tutors text, CTA row, FAQ */
+.ap-trust { list-style: none; display: flex; flex-wrap: wrap; gap: 0.4rem 1.4rem; justify-content: center; margin: 1.5rem auto 0; padding: 0; max-width: 680px; }
+.ap-trust li { position: relative; padding-left: 1.2rem; font-size: 0.85rem; color: var(--forest-dark); font-weight: 500; }
+.ap-trust li::before { content: "\2713"; position: absolute; left: 0; color: var(--forest); font-weight: 700; }
+.ap-text { max-width: 640px; margin: 0 auto; }
+.ap-text p { color: var(--muted); font-size: 0.97rem; line-height: 1.85; margin-bottom: 1rem; }
+.ap-cta-row { display: flex; gap: 0.75rem; justify-content: center; flex-wrap: wrap; margin-top: 1.25rem; }
+.ap-why-intro p + p { margin-top: 0.9rem; }
+.faq-list { border-top: var(--border); max-width: 760px; margin: 0 auto; }
+.faq-item { border-bottom: var(--border); }
+.faq-item summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 1.5rem; padding: 1.2rem 0.25rem; font-size: 1rem; font-weight: 500; color: var(--ink); }
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary:hover { color: var(--forest-dark); }
+.faq-toggle { position: relative; flex-shrink: 0; width: 28px; height: 28px; border-radius: 50%; border: 1px solid var(--forest-border); }
+.faq-toggle::before, .faq-toggle::after { content: ""; position: absolute; left: 50%; top: 50%; width: 11px; height: 1.6px; background: var(--forest); transform: translate(-50%, -50%); transition: transform 0.2s; }
+.faq-toggle::after { transform: translate(-50%, -50%) rotate(90deg); }
+.faq-item[open] .faq-toggle { background: var(--forest-pale); }
+.faq-item[open] .faq-toggle::after { transform: translate(-50%, -50%) rotate(0deg); }
+.faq-item p { font-size: 0.94rem; color: var(--muted); line-height: 1.8; padding: 0 3rem 1.35rem 0.25rem; }
+.faq-item p a { color: var(--forest-dark); }
+@media (max-width: 600px) { .faq-item p { padding-right: 0.25rem; } }
